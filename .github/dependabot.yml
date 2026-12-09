@@ -18,3 +18,8 @@ updates:
       content-engineer:
         patterns:
           - "@focusreactive/*"
+    cooldown:
+      default-days: 1
+      semver-patch-days: 1
+      semver-minor-days: 3
+      semver-major-days: 7
